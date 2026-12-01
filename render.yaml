@@ -13,5 +13,5 @@ services:
       --port=$PORT
       --MappingKernelManager.cull_idle_timeout=120
       --MappingKernelManager.cull_interval=60
-    healthCheckPath: /
+    healthCheckPath: /voila/templates/lab/static/voila-style.js
     autoDeploy: true
